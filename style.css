@@ -1,0 +1,861 @@
+/* ==============================
+   RESET
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ==============================
+   BODY
+============================== */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #18202a;
+}
+
+
+/* ==============================
+   NAVBAR
+============================== */
+
+.navbar {
+    height: 70px;
+    padding: 0 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: #111827;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+
+    transition: color 0.2s ease;
+}
+
+.navbar a:hover {
+    color: #f39c12;
+}
+
+
+/* ==============================
+   HERO
+============================== */
+
+.hero {
+    min-height: 380px;
+
+    padding: 60px 9%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background:
+        radial-gradient(
+            circle at 80% 50%,
+            rgba(223, 13, 132, 0.12),
+            transparent 45%
+        ),
+        #111827;
+
+    color: white;
+}
+
+
+/* ==============================
+   TAG
+============================== */
+
+.tag {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #ff0285;
+
+    margin-bottom: 12px;
+}
+
+
+/* ==============================
+   HERO HEADING
+============================== */
+
+.hero h1 {
+    margin: 0 0 22px;
+
+    font-size: clamp(38px, 4vw, 52px);
+    line-height: 1.05;
+
+    font-weight: 800;
+    letter-spacing: -1.5px;
+
+    max-width: 600px;
+}
+
+.hero h1 span {
+    display: inline;
+    color: #f59e0b;
+}
+
+
+/* ==============================
+   HERO TEXT
+============================== */
+
+.hero-text {
+    max-width: 600px;
+
+    color: #cbd0d6;
+
+    font-size: 17px;
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+
+/* ==============================
+   GENERAL BUTTON
+============================== */
+
+button {
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   AUTO ALLOCATE BUTTON
+============================== */
+
+#autoAllocateBtn {
+    margin-top: 10px;
+
+    padding: 14px 24px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #01042e;
+    color: #f4f5f7;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+/* Hover */
+
+#autoAllocateBtn:hover {
+    transform: translateY(-2px);
+
+    background: #fbbf24;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Click */
+
+#autoAllocateBtn:active {
+    transform: translateY(0);
+
+    box-shadow:
+        0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Keyboard focus */
+
+#autoAllocateBtn:focus-visible {
+    outline: 3px solid rgba(245, 158, 11, 0.35);
+    outline-offset: 3px;
+}
+
+
+/* ==============================
+   HERO VISUAL
+============================== */
+
+.hero-visual {
+    font-size: 220px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 0.95;
+}
+
+
+/* ==============================
+   DASHBOARD
+============================== */
+
+.dashboard {
+    width: 84%;
+    max-width: 1300px;
+
+    margin: 50px auto;
+}
+
+
+/* ==============================
+   SECTIONS
+============================== */
+
+.section {
+    margin-top: 55px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    color: #111827;
+}
+
+
+/* ==============================
+   STATS
+============================== */
+
+.stats {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.stat-card {
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 14px;
+
+    border: 1px solid #e1e1e1;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 22px rgba(0, 0, 0, 0.07);
+}
+
+.stat-card span {
+    font-size: 25px;
+}
+
+.stat-card p {
+    margin-top: 15px;
+
+    color: #777;
+}
+
+.stat-card h3 {
+    font-size: 32px;
+
+    margin-top: 5px;
+}
+
+
+/* ==============================
+   PLATFORM GRID
+============================== */
+
+.platform-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 18px;
+}
+
+
+/* ==============================
+   CARDS
+============================== */
+
+.platform-card,
+.train-card,
+.allocation-card {
+    background: white;
+
+    border: 1px solid #e1e1e1;
+
+    border-radius: 12px;
+
+    padding: 22px;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.platform-card:hover,
+.train-card:hover,
+.allocation-card:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 7px 20px rgba(0, 0, 0, 0.06);
+}
+
+.platform-card h3,
+.train-card h3 {
+    margin-bottom: 10px;
+}
+
+
+/* ==============================
+   PLATFORM STATUS
+============================== */
+
+.platform-free {
+    border-left: 5px solid #27ae60;
+}
+
+.platform-occupied {
+    border-left: 5px solid #e74c3c;
+}
+
+
+/* ==============================
+   TRAIN / ALLOCATION LIST
+============================== */
+
+.train-list,
+.allocation-list {
+    display: grid;
+    gap: 15px;
+}
+
+
+/* ==============================
+   TRAIN CARD
+============================== */
+
+.train-card {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* ==============================
+   SECONDARY BUTTON
+============================== */
+
+.secondary-btn {
+    background: #18202a;
+
+    color: white;
+
+    padding: 12px 18px;
+
+    border-radius: 8px;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.secondary-btn:hover {
+    background: #f59e0b;
+
+    color: #111827;
+
+    transform: translateY(-1px);
+}
+
+
+/* ==============================
+   CURRENT TIME
+============================== */
+
+.current-time {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 20px;
+
+    margin: 15px 0 25px;
+
+    border-radius: 12px;
+
+    background: #f5f7fa;
+
+    border: 1px solid #e5e7eb;
+}
+
+.current-time span {
+    font-weight: 600;
+}
+
+.current-time strong {
+    font-size: 20px;
+}
+
+
+/* ==============================
+   CURRENT TRAIN
+============================== */
+
+.current-train {
+    margin-top: 12px;
+
+    padding-top: 10px;
+
+    border-top: 1px solid #ddd;
+}
+
+.current-train strong {
+    font-size: 16px;
+}
+
+.current-train p {
+    margin: 4px 0;
+}
+
+.current-train small {
+    color: #666;
+}
+
+
+/* ==============================
+   PLATFORM STATUS TEXT
+============================== */
+
+.platform-status {
+    margin: 6px 0;
+
+    font-weight: 500;
+}
+
+.platform-status.occupied {
+    color: #d32f2f;
+}
+
+.platform-status.available {
+    color: #2e7d32;
+}
+
+.no-train {
+    margin-top: 15px;
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+/* ==============================
+   ADD TRAIN FORM
+============================== */
+
+.add-train-form {
+    margin-top: 25px;
+
+    padding: 25px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.08);
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 16px;
+}
+
+
+/* Form heading */
+
+.add-train-form h3 {
+    grid-column: 1 / -1;
+
+    margin: 0 0 5px;
+
+    font-size: 22px;
+
+    color: #111827;
+}
+
+
+/* ==============================
+   INPUTS
+============================== */
+
+.add-train-form input,
+.add-train-form select {
+    width: 100%;
+
+    padding: 11px 13px;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    box-sizing: border-box;
+
+    background: #fff;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.add-train-form input:focus,
+.add-train-form select:focus {
+    outline: none;
+
+    border-color: #f59e0b;
+
+    box-shadow:
+        0 0 0 3px rgba(245, 158, 11, 0.15);
+}
+
+
+/* ==============================
+   LABELS
+============================== */
+
+.add-train-form label {
+    font-size: 13px;
+
+    font-weight: 600;
+
+    margin-bottom: -10px;
+}
+
+
+/* ==============================
+   FORM BUTTONS
+============================== */
+
+.form-buttons {
+    grid-column: 1 / -1;
+
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 5px;
+}
+
+.form-buttons button {
+    padding: 11px 20px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* ==============================
+   ADD TRAIN BUTTON
+============================== */
+
+.form-buttons .primary-btn {
+    background: #111827;
+
+    color: white;
+}
+
+.form-buttons .primary-btn:hover {
+    background: #f59e0b;
+
+    color: #111827;
+
+    transform: translateY(-1px);
+}
+
+
+/* ==============================
+   CANCEL BUTTON
+============================== */
+
+.form-buttons .secondary-btn {
+    background: #e5e7eb;
+
+    color: #374151;
+}
+
+.form-buttons .secondary-btn:hover {
+    background: #d1d5db;
+
+    transform: translateY(-1px);
+}
+
+
+/* ==============================
+   ALLOCATION SECTIONS
+============================== */
+
+.allocation-section {
+    margin-bottom: 30px;
+}
+
+.allocation-section-title {
+    margin-bottom: 15px;
+
+    font-size: 20px;
+
+    color: #111827;
+}
+
+
+/* ==============================
+   WAITING ALLOCATION
+============================== */
+
+.allocation-card.waiting {
+    border-left: 5px solid #f59e0b;
+
+    background: #fffdf5;
+}
+
+
+/* ==============================
+   ALLOCATED ALLOCATION
+============================== */
+
+.allocation-card {
+    border-left: 5px solid #27ae60;
+}
+
+
+/* ==============================
+   NO ALLOCATION
+============================== */
+
+.no-allocation {
+    padding: 20px;
+
+    color: #777;
+
+    background: white;
+
+    border-radius: 12px;
+
+    border: 1px solid #e5e7eb;
+}
+
+
+/* ==============================
+   RESPONSIVE — TABLET
+============================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .hero {
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-visual {
+        font-size: 100px;
+    }
+
+    .dashboard {
+        width: 90%;
+    }
+
+    .stats {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+
+/* ==============================
+   RESPONSIVE — MOBILE
+============================== */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        height: 65px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .navbar nav {
+        display: none;
+    }
+
+    .hero {
+        min-height: 420px;
+
+        padding: 50px 7%;
+
+        text-align: left;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+
+        letter-spacing: -1.5px;
+    }
+
+    .hero-text {
+        font-size: 16px;
+    }
+
+    .hero-visual {
+        display: none;
+    }
+
+    .dashboard {
+        width: 90%;
+
+        margin: 40px auto;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .train-card {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 10px;
+    }
+
+    .add-train-form {
+        grid-template-columns: 1fr;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .form-buttons button {
+        width: 100%;
+    }
+
+    .current-time {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 8px;
+    }
+}
+
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .hero {
+        padding: 45px 6%;
+    }
+
+    .dashboard {
+        width: 92%;
+    }
+}

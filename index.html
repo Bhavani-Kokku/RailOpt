@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RailOpt | Smart Platform Allocation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            🚅 RailOpt
+        </div>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#platforms">Platforms</a>
+            <a href="#trains">Trains</a>
+            <a href="#allocations">Allocations</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero">
+            <div>
+                <p class="tag">SMART RAILWAY MANAGEMENT</p>
+
+                <h1>
+                    Smarter Platform Allocation.
+                </h1>
+
+                <p class="hero-text">
+                    Automatically allocate trains to platforms,
+                    detect scheduling conflicts, and manage station
+                    operations efficiently.
+                </p>
+
+            </div>
+
+            <div class="hero-visual">
+                🚉
+            </div>
+        </section>
+
+
+        <!-- Dashboard -->
+        <section id="dashboard" class="dashboard">
+            <div class="current-time">
+                            <span>🕐 Current Time</span>
+                            <strong id="currentTime">--:--:--</strong>
+                        </div>
+            <div class="section-heading">
+                <div>
+                    <p class="tag">OVERVIEW</p>
+                    <h2>Station Dashboard</h2>
+                </div>
+            </div>
+
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <span>🚆</span>
+                    <p>Total Trains</p>
+                    <h3 id="totalTrains">0</h3>
+                </div>
+
+                <div class="stat-card">
+                    <span>🛤️</span>
+                    <p>Platforms</p>
+                    <h3 id="totalPlatforms">0</h3>
+                </div>
+
+                <div class="stat-card">
+                    <span>✅</span>
+                    <p>Allocated</p>
+                    <h3 id="allocatedCount">0</h3>
+                </div>
+
+                <div class="stat-card">
+                    <span>⚠️</span>
+                    <p>Conflicts</p>
+                    <h3 id="conflictCount">0</h3>
+                </div>
+
+            </div>
+
+
+            <!-- Platforms -->
+            <div id="platforms" class="section">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="tag">LIVE STATUS</p>
+                        <h2>Platform Status</h2>
+                        
+                    </div>
+                </div>
+
+                <div id="platformList" class="platform-grid">
+                    <!-- Platforms will appear here -->
+                </div>
+
+            </div>
+
+
+            <!-- Trains -->
+            <div id="trains" class="section">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="tag">SCHEDULE</p>
+                        <h2>Today's Trains</h2>
+                    </div>
+
+                    <button id="addTrainBtn" class="secondary-btn">
+                        + Add Train
+                    </button>
+                </div>
+
+                <div id="trainList" class="train-list">
+                    <!-- Trains will appear here -->
+                </div>
+
+            </div>
+            <br>
+            <br>
+            <button id="autoAllocateBtn">
+                ⚡ Auto Allocate Platforms
+            </button>
+            <br>
+            <!-- Allocations -->
+            <div id="allocations" class="section">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="tag">SYSTEM DECISIONS</p>
+                        <h2>Platform Allocations</h2>
+                        <div id="allocationList"></div>
+                    </div>
+                </div>
+
+                <div id="allocationList" class="allocation-list">
+                    <!-- Allocation results -->
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Firebase + our JavaScript -->
+    <script type="module" src="script.js">
+        // Import the functions you need from the SDKs you need
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.17.1/firebase-app.js";
+        // TODO: Add SDKs for Firebase products that you want to use
+        // https://firebase.google.com/docs/web/setup#available-libraries
+
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyA1-hZCwepLypHkMKkPpfmEY0WnILzNUeE",
+            authDomain: "railopt-588f6.firebaseapp.com",
+            projectId: "railopt-588f6",
+            storageBucket: "railopt-588f6.firebasestorage.app",
+            messagingSenderId: "242334272245",
+            appId: "1:242334272245:web:7271336b025dc16508d3bc"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+    </script>
+
+</body>
+
+</html>
